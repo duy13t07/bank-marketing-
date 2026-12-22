@@ -1,0 +1,4 @@
+model,cv_pr_auc,train_pr_auc,gap,best_params
+LogReg,0.45059708519441377,0.45808448066845536,0.0074873954740415916,"{'clf__C': 10, 'clf__class_weight': None}"
+RandomForest,0.4683468449202522,0.5796400552468534,0.11129321032660117,"{'clf__n_estimators': 500, 'clf__min_samples_leaf': 10, 'clf__max_features': 'sqrt', 'clf__max_depth': 16, 'clf__class_weight': None}"
+XGBoost,0.46808121870728653,0.5260018732892938,0.05792065458200729,"{'clf__subsample': 0.7, 'clf__scale_pos_weight': 1, 'clf__n_estimators': 200, 'clf__min_child_weight': 1, 'clf__max_depth': 3, 'clf__learning_rate': 0.1, 'clf__colsample_bytree': 0.6}"
