@@ -1,1 +1,215 @@
-
+{
+  "input_features": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome",
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "cat_cols": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "cat_options": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single",
+      "unknown"
+    ],
+    "education": [
+      "basic.4y",
+      "basic.6y",
+      "basic.9y",
+      "high.school",
+      "illiterate",
+      "professional.course",
+      "university.degree",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "day_of_week": [
+      "fri",
+      "mon",
+      "thu",
+      "tue",
+      "wed"
+    ],
+    "poutcome": [
+      "failure",
+      "nonexistent",
+      "success"
+    ]
+  },
+  "num_stats": {
+    "age": {
+      "min": 17.0,
+      "max": 98.0,
+      "median": 38.0,
+      "is_int": true
+    },
+    "campaign": {
+      "min": 1.0,
+      "max": 56.0,
+      "median": 2.0,
+      "is_int": true
+    },
+    "pdays": {
+      "min": 0.0,
+      "max": 999.0,
+      "median": 999.0,
+      "is_int": true
+    },
+    "previous": {
+      "min": 0.0,
+      "max": 7.0,
+      "median": 0.0,
+      "is_int": true
+    },
+    "emp.var.rate": {
+      "min": -3.4,
+      "max": 1.4,
+      "median": 1.1,
+      "is_int": false
+    },
+    "cons.price.idx": {
+      "min": 92.201,
+      "max": 94.767,
+      "median": 93.749,
+      "is_int": false
+    },
+    "cons.conf.idx": {
+      "min": -50.8,
+      "max": -26.9,
+      "median": -41.8,
+      "is_int": false
+    },
+    "euribor3m": {
+      "min": 0.634,
+      "max": 5.045,
+      "median": 4.857,
+      "is_int": false
+    },
+    "nr.employed": {
+      "min": 4963.6,
+      "max": 5228.1,
+      "median": 5191.0,
+      "is_int": false
+    }
+  },
+  "models": [
+    "LogReg",
+    "RandomForest",
+    "XGBoost"
+  ],
+  "best_model": "RandomForest",
+  "thresholds": {
+    "LogReg": 0.19999999999999996,
+    "RandomForest": 0.20999999999999996,
+    "XGBoost": 0.20999999999999996
+  },
+  "test_metrics": {
+    "LogReg (baseline, ngưỡng 0.5)": {
+      "threshold": 0.5,
+      "accuracy": 0.8981,
+      "precision": 0.6469,
+      "recall": 0.2112,
+      "f1": 0.3184,
+      "roc_auc": 0.8005,
+      "pr_auc": 0.4536
+    },
+    "LogReg (tinh chỉnh)": {
+      "threshold": 0.2,
+      "accuracy": 0.8721,
+      "precision": 0.4487,
+      "recall": 0.5894,
+      "f1": 0.5095,
+      "roc_auc": 0.8003,
+      "pr_auc": 0.4535
+    },
+    "RandomForest (tinh chỉnh)": {
+      "threshold": 0.21,
+      "accuracy": 0.8759,
+      "precision": 0.4614,
+      "recall": 0.6056,
+      "f1": 0.5238,
+      "roc_auc": 0.8125,
+      "pr_auc": 0.4892
+    },
+    "XGBoost (tinh chỉnh)": {
+      "threshold": 0.21,
+      "accuracy": 0.882,
+      "precision": 0.4806,
+      "recall": 0.5873,
+      "f1": 0.5286,
+      "roc_auc": 0.8122,
+      "pr_auc": 0.4822
+    }
+  }
+}
